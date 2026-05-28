@@ -1,0 +1,41 @@
+Package: ladalr
+Title: Tools, Data, and Utilities for LADAL Tutorials
+Version: 0.1.0
+Authors@R: 
+    person("Martin", "Schweinberger",
+           email = "m.schweinberger@uq.edu.au",
+           role = c("aut", "cre"),
+           comment = c(ORCID = "0000-0003-1923-9153"))
+Description: Provides functions, datasets, and package loading utilities for
+    the Language Technology and Data Analysis Laboratory (LADAL) tutorials at
+    the University of Queensland <https://ladal.edu.au>. Loading this package
+    attaches the core set of packages used across LADAL tutorials (dplyr,
+    ggplot2, flextable, tidyr, stringr, checkdown, purrr, tibble, readr) and
+    makes tutorial datasets available by name. Helper functions reduce
+    boilerplate code in tutorial source files.
+License: CC BY 4.0
+URL: https://ladal.edu.au, https://github.com/LADAL/ladalr
+BugReports: https://github.com/LADAL/ladalr/issues
+Encoding: UTF-8
+LazyData: true
+LazyDataCompression: xz
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
+Depends:
+    R (>= 4.1.0),
+    dplyr (>= 1.1.0),
+    ggplot2 (>= 3.4.0),
+    flextable (>= 0.9.0),
+    tidyr (>= 1.3.0),
+    stringr (>= 1.5.0),
+    checkdown (>= 0.0.2),
+    purrr (>= 1.0.0),
+    tibble (>= 3.2.0),
+    readr (>= 2.1.0)
+Imports:
+    stats (>= 4.1.0)
+Suggests:
+    quanteda (>= 3.3.0),
+    tidytext (>= 0.4.0),
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3

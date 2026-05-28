@@ -1,0 +1,8 @@
+^.*\.Rproj$
+^\.Rproj\.user$
+^data-raw$
+^data_raw$
+^\.github$
+^cran-comments\.md$
+^revdep$
+^README\.Rmd$
